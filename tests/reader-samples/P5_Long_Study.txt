@@ -1,0 +1,1947 @@
+前言
+
+这是一份为阅读器压力测试生成的长篇学习资料，所有内容均为本次测试原创。
+
+第1章 函数与方程
+
+第1章第1段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 1: explain the idea in your own words and connect it with a worked example.
+
+第1章第2段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 2: explain the idea in your own words and connect it with a worked example.
+
+第1章第3段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 3: explain the idea in your own words and connect it with a worked example.
+
+第1章第4段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 4: explain the idea in your own words and connect it with a worked example.
+
+第1章第5段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 5: explain the idea in your own words and connect it with a worked example.
+
+第1章第6段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 6: explain the idea in your own words and connect it with a worked example.
+
+第1章第7段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 7: explain the idea in your own words and connect it with a worked example.
+
+第1章第8段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 8: explain the idea in your own words and connect it with a worked example.
+
+第1章第9段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 9: explain the idea in your own words and connect it with a worked example.
+
+第1章第10段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 10: explain the idea in your own words and connect it with a worked example.
+
+第1章第11段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 11: explain the idea in your own words and connect it with a worked example.
+
+第1章第12段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 12: explain the idea in your own words and connect it with a worked example.
+
+第1章第13段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 13: explain the idea in your own words and connect it with a worked example.
+
+第1章第14段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 14: explain the idea in your own words and connect it with a worked example.
+
+第1章第15段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 15: explain the idea in your own words and connect it with a worked example.
+
+第1章第16段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 16: explain the idea in your own words and connect it with a worked example.
+
+第1章第17段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 17: explain the idea in your own words and connect it with a worked example.
+
+第1章第18段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 18: explain the idea in your own words and connect it with a worked example.
+
+第1章第19段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 19: explain the idea in your own words and connect it with a worked example.
+
+第1章第20段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 20: explain the idea in your own words and connect it with a worked example.
+
+第1章第21段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 21: explain the idea in your own words and connect it with a worked example.
+
+第1章第22段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 22: explain the idea in your own words and connect it with a worked example.
+
+第1章第23段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 23: explain the idea in your own words and connect it with a worked example.
+
+第1章第24段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 24: explain the idea in your own words and connect it with a worked example.
+
+第1章第25段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 25: explain the idea in your own words and connect it with a worked example.
+
+第1章第26段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 26: explain the idea in your own words and connect it with a worked example.
+
+第1章第27段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 27: explain the idea in your own words and connect it with a worked example.
+
+第1章第28段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 28: explain the idea in your own words and connect it with a worked example.
+
+第1章第29段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 29: explain the idea in your own words and connect it with a worked example.
+
+第1章第30段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 30: explain the idea in your own words and connect it with a worked example.
+
+第1章第31段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 31: explain the idea in your own words and connect it with a worked example.
+
+第1章第32段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 32: explain the idea in your own words and connect it with a worked example.
+
+第1章第33段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 33: explain the idea in your own words and connect it with a worked example.
+
+第1章第34段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 34: explain the idea in your own words and connect it with a worked example.
+
+第1章第35段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 35: explain the idea in your own words and connect it with a worked example.
+
+第1章第36段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 36: explain the idea in your own words and connect it with a worked example.
+
+第1章第37段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 37: explain the idea in your own words and connect it with a worked example.
+
+第1章第38段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 38: explain the idea in your own words and connect it with a worked example.
+
+第1章第39段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 39: explain the idea in your own words and connect it with a worked example.
+
+第1章第40段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 40: explain the idea in your own words and connect it with a worked example.
+
+第1章第41段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 41: explain the idea in your own words and connect it with a worked example.
+
+第1章第42段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 42: explain the idea in your own words and connect it with a worked example.
+
+第1章第43段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 43: explain the idea in your own words and connect it with a worked example.
+
+第1章第44段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 44: explain the idea in your own words and connect it with a worked example.
+
+第1章第45段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 45: explain the idea in your own words and connect it with a worked example.
+
+第1章第46段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 46: explain the idea in your own words and connect it with a worked example.
+
+第1章第47段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 47: explain the idea in your own words and connect it with a worked example.
+
+第1章第48段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 48: explain the idea in your own words and connect it with a worked example.
+
+第1章第49段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 49: explain the idea in your own words and connect it with a worked example.
+
+第1章第50段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 50: explain the idea in your own words and connect it with a worked example.
+
+第1章第51段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 51: explain the idea in your own words and connect it with a worked example.
+
+第1章第52段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 52: explain the idea in your own words and connect it with a worked example.
+
+第1章第53段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 53: explain the idea in your own words and connect it with a worked example.
+
+第1章第54段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 54: explain the idea in your own words and connect it with a worked example.
+
+第1章第55段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 55: explain the idea in your own words and connect it with a worked example.
+
+第1章第56段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 56: explain the idea in your own words and connect it with a worked example.
+
+第1章第57段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 57: explain the idea in your own words and connect it with a worked example.
+
+第1章第58段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 58: explain the idea in your own words and connect it with a worked example.
+
+第1章第59段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 59: explain the idea in your own words and connect it with a worked example.
+
+第1章第60段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 60: explain the idea in your own words and connect it with a worked example.
+
+第1章第61段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 61: explain the idea in your own words and connect it with a worked example.
+
+第1章第62段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 62: explain the idea in your own words and connect it with a worked example.
+
+第1章第63段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 63: explain the idea in your own words and connect it with a worked example.
+
+第1章第64段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 64: explain the idea in your own words and connect it with a worked example.
+
+第1章第65段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 65: explain the idea in your own words and connect it with a worked example.
+
+第1章第66段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 66: explain the idea in your own words and connect it with a worked example.
+
+第1章第67段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 67: explain the idea in your own words and connect it with a worked example.
+
+第1章第68段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 68: explain the idea in your own words and connect it with a worked example.
+
+第1章第69段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 69: explain the idea in your own words and connect it with a worked example.
+
+第1章第70段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 70: explain the idea in your own words and connect it with a worked example.
+
+第1章第71段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 71: explain the idea in your own words and connect it with a worked example.
+
+第1章第72段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 72: explain the idea in your own words and connect it with a worked example.
+
+第1章第73段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 73: explain the idea in your own words and connect it with a worked example.
+
+第1章第74段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 74: explain the idea in your own words and connect it with a worked example.
+
+第1章第75段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 75: explain the idea in your own words and connect it with a worked example.
+
+第1章第76段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 76: explain the idea in your own words and connect it with a worked example.
+
+第1章第77段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 77: explain the idea in your own words and connect it with a worked example.
+
+第1章第78段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 78: explain the idea in your own words and connect it with a worked example.
+
+第1章第79段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 79: explain the idea in your own words and connect it with a worked example.
+
+第1章第80段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 80: explain the idea in your own words and connect it with a worked example.
+
+第1章第81段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 81: explain the idea in your own words and connect it with a worked example.
+
+第1章第82段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 82: explain the idea in your own words and connect it with a worked example.
+
+第1章第83段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 83: explain the idea in your own words and connect it with a worked example.
+
+第1章第84段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 84: explain the idea in your own words and connect it with a worked example.
+
+第1章第85段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 85: explain the idea in your own words and connect it with a worked example.
+
+第1章第86段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 86: explain the idea in your own words and connect it with a worked example.
+
+第1章第87段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 87: explain the idea in your own words and connect it with a worked example.
+
+第1章第88段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 88: explain the idea in your own words and connect it with a worked example.
+
+第1章第89段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 89: explain the idea in your own words and connect it with a worked example.
+
+第1章第90段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 90: explain the idea in your own words and connect it with a worked example.
+
+第1章第91段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 91: explain the idea in your own words and connect it with a worked example.
+
+第1章第92段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 92: explain the idea in your own words and connect it with a worked example.
+
+第1章第93段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 93: explain the idea in your own words and connect it with a worked example.
+
+第1章第94段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 94: explain the idea in your own words and connect it with a worked example.
+
+第1章第95段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 95: explain the idea in your own words and connect it with a worked example.
+
+第1章第96段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 96: explain the idea in your own words and connect it with a worked example.
+
+第1章第97段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 97: explain the idea in your own words and connect it with a worked example.
+
+第1章第98段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 98: explain the idea in your own words and connect it with a worked example.
+
+第1章第99段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 99: explain the idea in your own words and connect it with a worked example.
+
+第1章第100段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 100: explain the idea in your own words and connect it with a worked example.
+
+第1章第101段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 101: explain the idea in your own words and connect it with a worked example.
+
+第1章第102段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 102: explain the idea in your own words and connect it with a worked example.
+
+第1章第103段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 103: explain the idea in your own words and connect it with a worked example.
+
+第1章第104段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 104: explain the idea in your own words and connect it with a worked example.
+
+第1章第105段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 105: explain the idea in your own words and connect it with a worked example.
+
+第1章第106段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 106: explain the idea in your own words and connect it with a worked example.
+
+第1章第107段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 107: explain the idea in your own words and connect it with a worked example.
+
+第1章第108段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 108: explain the idea in your own words and connect it with a worked example.
+
+第1章第109段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 109: explain the idea in your own words and connect it with a worked example.
+
+第1章第110段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 110: explain the idea in your own words and connect it with a worked example.
+
+第1章第111段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 111: explain the idea in your own words and connect it with a worked example.
+
+第1章第112段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 112: explain the idea in your own words and connect it with a worked example.
+
+第1章第113段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 113: explain the idea in your own words and connect it with a worked example.
+
+第1章第114段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 114: explain the idea in your own words and connect it with a worked example.
+
+第1章第115段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 115: explain the idea in your own words and connect it with a worked example.
+
+第1章第116段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 116: explain the idea in your own words and connect it with a worked example.
+
+第1章第117段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 117: explain the idea in your own words and connect it with a worked example.
+
+第1章第118段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 118: explain the idea in your own words and connect it with a worked example.
+
+第1章第119段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 119: explain the idea in your own words and connect it with a worked example.
+
+第1章第120段：先确定定义域，再化简解析式，最后结合图像检查零点所在的区间。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 120: explain the idea in your own words and connect it with a worked example.
+
+
+第2章 平面向量
+
+第2章第1段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 1: explain the idea in your own words and connect it with a worked example.
+
+第2章第2段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 2: explain the idea in your own words and connect it with a worked example.
+
+第2章第3段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 3: explain the idea in your own words and connect it with a worked example.
+
+第2章第4段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 4: explain the idea in your own words and connect it with a worked example.
+
+第2章第5段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 5: explain the idea in your own words and connect it with a worked example.
+
+第2章第6段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 6: explain the idea in your own words and connect it with a worked example.
+
+第2章第7段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 7: explain the idea in your own words and connect it with a worked example.
+
+第2章第8段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 8: explain the idea in your own words and connect it with a worked example.
+
+第2章第9段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 9: explain the idea in your own words and connect it with a worked example.
+
+第2章第10段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 10: explain the idea in your own words and connect it with a worked example.
+
+第2章第11段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 11: explain the idea in your own words and connect it with a worked example.
+
+第2章第12段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 12: explain the idea in your own words and connect it with a worked example.
+
+第2章第13段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 13: explain the idea in your own words and connect it with a worked example.
+
+第2章第14段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 14: explain the idea in your own words and connect it with a worked example.
+
+第2章第15段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 15: explain the idea in your own words and connect it with a worked example.
+
+第2章第16段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 16: explain the idea in your own words and connect it with a worked example.
+
+第2章第17段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 17: explain the idea in your own words and connect it with a worked example.
+
+第2章第18段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 18: explain the idea in your own words and connect it with a worked example.
+
+第2章第19段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 19: explain the idea in your own words and connect it with a worked example.
+
+第2章第20段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 20: explain the idea in your own words and connect it with a worked example.
+
+第2章第21段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 21: explain the idea in your own words and connect it with a worked example.
+
+第2章第22段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 22: explain the idea in your own words and connect it with a worked example.
+
+第2章第23段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 23: explain the idea in your own words and connect it with a worked example.
+
+第2章第24段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 24: explain the idea in your own words and connect it with a worked example.
+
+第2章第25段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 25: explain the idea in your own words and connect it with a worked example.
+
+第2章第26段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 26: explain the idea in your own words and connect it with a worked example.
+
+第2章第27段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 27: explain the idea in your own words and connect it with a worked example.
+
+第2章第28段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 28: explain the idea in your own words and connect it with a worked example.
+
+第2章第29段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 29: explain the idea in your own words and connect it with a worked example.
+
+第2章第30段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 30: explain the idea in your own words and connect it with a worked example.
+
+第2章第31段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 31: explain the idea in your own words and connect it with a worked example.
+
+第2章第32段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 32: explain the idea in your own words and connect it with a worked example.
+
+第2章第33段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 33: explain the idea in your own words and connect it with a worked example.
+
+第2章第34段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 34: explain the idea in your own words and connect it with a worked example.
+
+第2章第35段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 35: explain the idea in your own words and connect it with a worked example.
+
+第2章第36段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 36: explain the idea in your own words and connect it with a worked example.
+
+第2章第37段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 37: explain the idea in your own words and connect it with a worked example.
+
+第2章第38段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 38: explain the idea in your own words and connect it with a worked example.
+
+第2章第39段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 39: explain the idea in your own words and connect it with a worked example.
+
+第2章第40段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 40: explain the idea in your own words and connect it with a worked example.
+
+第2章第41段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 41: explain the idea in your own words and connect it with a worked example.
+
+第2章第42段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 42: explain the idea in your own words and connect it with a worked example.
+
+第2章第43段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 43: explain the idea in your own words and connect it with a worked example.
+
+第2章第44段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 44: explain the idea in your own words and connect it with a worked example.
+
+第2章第45段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 45: explain the idea in your own words and connect it with a worked example.
+
+第2章第46段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 46: explain the idea in your own words and connect it with a worked example.
+
+第2章第47段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 47: explain the idea in your own words and connect it with a worked example.
+
+第2章第48段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 48: explain the idea in your own words and connect it with a worked example.
+
+第2章第49段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 49: explain the idea in your own words and connect it with a worked example.
+
+第2章第50段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 50: explain the idea in your own words and connect it with a worked example.
+
+第2章第51段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 51: explain the idea in your own words and connect it with a worked example.
+
+第2章第52段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 52: explain the idea in your own words and connect it with a worked example.
+
+第2章第53段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 53: explain the idea in your own words and connect it with a worked example.
+
+第2章第54段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 54: explain the idea in your own words and connect it with a worked example.
+
+第2章第55段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 55: explain the idea in your own words and connect it with a worked example.
+
+第2章第56段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 56: explain the idea in your own words and connect it with a worked example.
+
+第2章第57段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 57: explain the idea in your own words and connect it with a worked example.
+
+第2章第58段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 58: explain the idea in your own words and connect it with a worked example.
+
+第2章第59段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 59: explain the idea in your own words and connect it with a worked example.
+
+第2章第60段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 60: explain the idea in your own words and connect it with a worked example.
+
+第2章第61段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 61: explain the idea in your own words and connect it with a worked example.
+
+第2章第62段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 62: explain the idea in your own words and connect it with a worked example.
+
+第2章第63段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 63: explain the idea in your own words and connect it with a worked example.
+
+第2章第64段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 64: explain the idea in your own words and connect it with a worked example.
+
+第2章第65段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 65: explain the idea in your own words and connect it with a worked example.
+
+第2章第66段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 66: explain the idea in your own words and connect it with a worked example.
+
+第2章第67段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 67: explain the idea in your own words and connect it with a worked example.
+
+第2章第68段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 68: explain the idea in your own words and connect it with a worked example.
+
+第2章第69段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 69: explain the idea in your own words and connect it with a worked example.
+
+第2章第70段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 70: explain the idea in your own words and connect it with a worked example.
+
+第2章第71段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 71: explain the idea in your own words and connect it with a worked example.
+
+第2章第72段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 72: explain the idea in your own words and connect it with a worked example.
+
+第2章第73段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 73: explain the idea in your own words and connect it with a worked example.
+
+第2章第74段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 74: explain the idea in your own words and connect it with a worked example.
+
+第2章第75段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 75: explain the idea in your own words and connect it with a worked example.
+
+第2章第76段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 76: explain the idea in your own words and connect it with a worked example.
+
+第2章第77段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 77: explain the idea in your own words and connect it with a worked example.
+
+第2章第78段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 78: explain the idea in your own words and connect it with a worked example.
+
+第2章第79段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 79: explain the idea in your own words and connect it with a worked example.
+
+第2章第80段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 80: explain the idea in your own words and connect it with a worked example.
+
+第2章第81段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 81: explain the idea in your own words and connect it with a worked example.
+
+第2章第82段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 82: explain the idea in your own words and connect it with a worked example.
+
+第2章第83段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 83: explain the idea in your own words and connect it with a worked example.
+
+第2章第84段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 84: explain the idea in your own words and connect it with a worked example.
+
+第2章第85段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 85: explain the idea in your own words and connect it with a worked example.
+
+第2章第86段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 86: explain the idea in your own words and connect it with a worked example.
+
+第2章第87段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 87: explain the idea in your own words and connect it with a worked example.
+
+第2章第88段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 88: explain the idea in your own words and connect it with a worked example.
+
+第2章第89段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 89: explain the idea in your own words and connect it with a worked example.
+
+第2章第90段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 90: explain the idea in your own words and connect it with a worked example.
+
+第2章第91段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 91: explain the idea in your own words and connect it with a worked example.
+
+第2章第92段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 92: explain the idea in your own words and connect it with a worked example.
+
+第2章第93段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 93: explain the idea in your own words and connect it with a worked example.
+
+第2章第94段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 94: explain the idea in your own words and connect it with a worked example.
+
+第2章第95段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 95: explain the idea in your own words and connect it with a worked example.
+
+第2章第96段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 96: explain the idea in your own words and connect it with a worked example.
+
+第2章第97段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 97: explain the idea in your own words and connect it with a worked example.
+
+第2章第98段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 98: explain the idea in your own words and connect it with a worked example.
+
+第2章第99段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 99: explain the idea in your own words and connect it with a worked example.
+
+第2章第100段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 100: explain the idea in your own words and connect it with a worked example.
+
+第2章第101段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 101: explain the idea in your own words and connect it with a worked example.
+
+第2章第102段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 102: explain the idea in your own words and connect it with a worked example.
+
+第2章第103段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 103: explain the idea in your own words and connect it with a worked example.
+
+第2章第104段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 104: explain the idea in your own words and connect it with a worked example.
+
+第2章第105段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 105: explain the idea in your own words and connect it with a worked example.
+
+第2章第106段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 106: explain the idea in your own words and connect it with a worked example.
+
+第2章第107段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 107: explain the idea in your own words and connect it with a worked example.
+
+第2章第108段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 108: explain the idea in your own words and connect it with a worked example.
+
+第2章第109段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 109: explain the idea in your own words and connect it with a worked example.
+
+第2章第110段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 110: explain the idea in your own words and connect it with a worked example.
+
+第2章第111段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 111: explain the idea in your own words and connect it with a worked example.
+
+第2章第112段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 112: explain the idea in your own words and connect it with a worked example.
+
+第2章第113段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 113: explain the idea in your own words and connect it with a worked example.
+
+第2章第114段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 114: explain the idea in your own words and connect it with a worked example.
+
+第2章第115段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 115: explain the idea in your own words and connect it with a worked example.
+
+第2章第116段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 116: explain the idea in your own words and connect it with a worked example.
+
+第2章第117段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 117: explain the idea in your own words and connect it with a worked example.
+
+第2章第118段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 118: explain the idea in your own words and connect it with a worked example.
+
+第2章第119段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 119: explain the idea in your own words and connect it with a worked example.
+
+第2章第120段：用有向线段表示向量，注意模长、方向以及数量积的几何意义。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 120: explain the idea in your own words and connect it with a worked example.
+
+
+第3章 三角恒等变换
+
+第3章第1段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 1: explain the idea in your own words and connect it with a worked example.
+
+第3章第2段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 2: explain the idea in your own words and connect it with a worked example.
+
+第3章第3段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 3: explain the idea in your own words and connect it with a worked example.
+
+第3章第4段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 4: explain the idea in your own words and connect it with a worked example.
+
+第3章第5段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 5: explain the idea in your own words and connect it with a worked example.
+
+第3章第6段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 6: explain the idea in your own words and connect it with a worked example.
+
+第3章第7段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 7: explain the idea in your own words and connect it with a worked example.
+
+第3章第8段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 8: explain the idea in your own words and connect it with a worked example.
+
+第3章第9段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 9: explain the idea in your own words and connect it with a worked example.
+
+第3章第10段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 10: explain the idea in your own words and connect it with a worked example.
+
+第3章第11段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 11: explain the idea in your own words and connect it with a worked example.
+
+第3章第12段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 12: explain the idea in your own words and connect it with a worked example.
+
+第3章第13段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 13: explain the idea in your own words and connect it with a worked example.
+
+第3章第14段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 14: explain the idea in your own words and connect it with a worked example.
+
+第3章第15段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 15: explain the idea in your own words and connect it with a worked example.
+
+第3章第16段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 16: explain the idea in your own words and connect it with a worked example.
+
+第3章第17段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 17: explain the idea in your own words and connect it with a worked example.
+
+第3章第18段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 18: explain the idea in your own words and connect it with a worked example.
+
+第3章第19段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 19: explain the idea in your own words and connect it with a worked example.
+
+第3章第20段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 20: explain the idea in your own words and connect it with a worked example.
+
+第3章第21段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 21: explain the idea in your own words and connect it with a worked example.
+
+第3章第22段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 22: explain the idea in your own words and connect it with a worked example.
+
+第3章第23段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 23: explain the idea in your own words and connect it with a worked example.
+
+第3章第24段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 24: explain the idea in your own words and connect it with a worked example.
+
+第3章第25段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 25: explain the idea in your own words and connect it with a worked example.
+
+第3章第26段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 26: explain the idea in your own words and connect it with a worked example.
+
+第3章第27段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 27: explain the idea in your own words and connect it with a worked example.
+
+第3章第28段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 28: explain the idea in your own words and connect it with a worked example.
+
+第3章第29段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 29: explain the idea in your own words and connect it with a worked example.
+
+第3章第30段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 30: explain the idea in your own words and connect it with a worked example.
+
+第3章第31段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 31: explain the idea in your own words and connect it with a worked example.
+
+第3章第32段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 32: explain the idea in your own words and connect it with a worked example.
+
+第3章第33段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 33: explain the idea in your own words and connect it with a worked example.
+
+第3章第34段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 34: explain the idea in your own words and connect it with a worked example.
+
+第3章第35段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 35: explain the idea in your own words and connect it with a worked example.
+
+第3章第36段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 36: explain the idea in your own words and connect it with a worked example.
+
+第3章第37段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 37: explain the idea in your own words and connect it with a worked example.
+
+第3章第38段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 38: explain the idea in your own words and connect it with a worked example.
+
+第3章第39段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 39: explain the idea in your own words and connect it with a worked example.
+
+第3章第40段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 40: explain the idea in your own words and connect it with a worked example.
+
+第3章第41段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 41: explain the idea in your own words and connect it with a worked example.
+
+第3章第42段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 42: explain the idea in your own words and connect it with a worked example.
+
+第3章第43段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 43: explain the idea in your own words and connect it with a worked example.
+
+第3章第44段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 44: explain the idea in your own words and connect it with a worked example.
+
+第3章第45段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 45: explain the idea in your own words and connect it with a worked example.
+
+第3章第46段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 46: explain the idea in your own words and connect it with a worked example.
+
+第3章第47段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 47: explain the idea in your own words and connect it with a worked example.
+
+第3章第48段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 48: explain the idea in your own words and connect it with a worked example.
+
+第3章第49段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 49: explain the idea in your own words and connect it with a worked example.
+
+第3章第50段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 50: explain the idea in your own words and connect it with a worked example.
+
+第3章第51段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 51: explain the idea in your own words and connect it with a worked example.
+
+第3章第52段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 52: explain the idea in your own words and connect it with a worked example.
+
+第3章第53段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 53: explain the idea in your own words and connect it with a worked example.
+
+第3章第54段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 54: explain the idea in your own words and connect it with a worked example.
+
+第3章第55段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 55: explain the idea in your own words and connect it with a worked example.
+
+第3章第56段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 56: explain the idea in your own words and connect it with a worked example.
+
+第3章第57段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 57: explain the idea in your own words and connect it with a worked example.
+
+第3章第58段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 58: explain the idea in your own words and connect it with a worked example.
+
+第3章第59段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 59: explain the idea in your own words and connect it with a worked example.
+
+第3章第60段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 60: explain the idea in your own words and connect it with a worked example.
+
+第3章第61段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 61: explain the idea in your own words and connect it with a worked example.
+
+第3章第62段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 62: explain the idea in your own words and connect it with a worked example.
+
+第3章第63段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 63: explain the idea in your own words and connect it with a worked example.
+
+第3章第64段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 64: explain the idea in your own words and connect it with a worked example.
+
+第3章第65段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 65: explain the idea in your own words and connect it with a worked example.
+
+第3章第66段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 66: explain the idea in your own words and connect it with a worked example.
+
+第3章第67段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 67: explain the idea in your own words and connect it with a worked example.
+
+第3章第68段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 68: explain the idea in your own words and connect it with a worked example.
+
+第3章第69段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 69: explain the idea in your own words and connect it with a worked example.
+
+第3章第70段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 70: explain the idea in your own words and connect it with a worked example.
+
+第3章第71段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 71: explain the idea in your own words and connect it with a worked example.
+
+第3章第72段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 72: explain the idea in your own words and connect it with a worked example.
+
+第3章第73段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 73: explain the idea in your own words and connect it with a worked example.
+
+第3章第74段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 74: explain the idea in your own words and connect it with a worked example.
+
+第3章第75段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 75: explain the idea in your own words and connect it with a worked example.
+
+第3章第76段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 76: explain the idea in your own words and connect it with a worked example.
+
+第3章第77段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 77: explain the idea in your own words and connect it with a worked example.
+
+第3章第78段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 78: explain the idea in your own words and connect it with a worked example.
+
+第3章第79段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 79: explain the idea in your own words and connect it with a worked example.
+
+第3章第80段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 80: explain the idea in your own words and connect it with a worked example.
+
+第3章第81段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 81: explain the idea in your own words and connect it with a worked example.
+
+第3章第82段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 82: explain the idea in your own words and connect it with a worked example.
+
+第3章第83段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 83: explain the idea in your own words and connect it with a worked example.
+
+第3章第84段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 84: explain the idea in your own words and connect it with a worked example.
+
+第3章第85段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 85: explain the idea in your own words and connect it with a worked example.
+
+第3章第86段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 86: explain the idea in your own words and connect it with a worked example.
+
+第3章第87段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 87: explain the idea in your own words and connect it with a worked example.
+
+第3章第88段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 88: explain the idea in your own words and connect it with a worked example.
+
+第3章第89段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 89: explain the idea in your own words and connect it with a worked example.
+
+第3章第90段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 90: explain the idea in your own words and connect it with a worked example.
+
+第3章第91段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 91: explain the idea in your own words and connect it with a worked example.
+
+第3章第92段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 92: explain the idea in your own words and connect it with a worked example.
+
+第3章第93段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 93: explain the idea in your own words and connect it with a worked example.
+
+第3章第94段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 94: explain the idea in your own words and connect it with a worked example.
+
+第3章第95段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 95: explain the idea in your own words and connect it with a worked example.
+
+第3章第96段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 96: explain the idea in your own words and connect it with a worked example.
+
+第3章第97段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 97: explain the idea in your own words and connect it with a worked example.
+
+第3章第98段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 98: explain the idea in your own words and connect it with a worked example.
+
+第3章第99段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 99: explain the idea in your own words and connect it with a worked example.
+
+第3章第100段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 100: explain the idea in your own words and connect it with a worked example.
+
+第3章第101段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 101: explain the idea in your own words and connect it with a worked example.
+
+第3章第102段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 102: explain the idea in your own words and connect it with a worked example.
+
+第3章第103段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 103: explain the idea in your own words and connect it with a worked example.
+
+第3章第104段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 104: explain the idea in your own words and connect it with a worked example.
+
+第3章第105段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 105: explain the idea in your own words and connect it with a worked example.
+
+第3章第106段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 106: explain the idea in your own words and connect it with a worked example.
+
+第3章第107段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 107: explain the idea in your own words and connect it with a worked example.
+
+第3章第108段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 108: explain the idea in your own words and connect it with a worked example.
+
+第3章第109段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 109: explain the idea in your own words and connect it with a worked example.
+
+第3章第110段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 110: explain the idea in your own words and connect it with a worked example.
+
+第3章第111段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 111: explain the idea in your own words and connect it with a worked example.
+
+第3章第112段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 112: explain the idea in your own words and connect it with a worked example.
+
+第3章第113段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 113: explain the idea in your own words and connect it with a worked example.
+
+第3章第114段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 114: explain the idea in your own words and connect it with a worked example.
+
+第3章第115段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 115: explain the idea in your own words and connect it with a worked example.
+
+第3章第116段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 116: explain the idea in your own words and connect it with a worked example.
+
+第3章第117段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 117: explain the idea in your own words and connect it with a worked example.
+
+第3章第118段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 118: explain the idea in your own words and connect it with a worked example.
+
+第3章第119段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 119: explain the idea in your own words and connect it with a worked example.
+
+第3章第120段：从同角三角函数关系出发，逐步推导和角公式与二倍角公式。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 120: explain the idea in your own words and connect it with a worked example.
+
+
+第4章 数列
+
+第4章第1段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 1: explain the idea in your own words and connect it with a worked example.
+
+第4章第2段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 2: explain the idea in your own words and connect it with a worked example.
+
+第4章第3段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 3: explain the idea in your own words and connect it with a worked example.
+
+第4章第4段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 4: explain the idea in your own words and connect it with a worked example.
+
+第4章第5段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 5: explain the idea in your own words and connect it with a worked example.
+
+第4章第6段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 6: explain the idea in your own words and connect it with a worked example.
+
+第4章第7段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 7: explain the idea in your own words and connect it with a worked example.
+
+第4章第8段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 8: explain the idea in your own words and connect it with a worked example.
+
+第4章第9段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 9: explain the idea in your own words and connect it with a worked example.
+
+第4章第10段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 10: explain the idea in your own words and connect it with a worked example.
+
+第4章第11段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 11: explain the idea in your own words and connect it with a worked example.
+
+第4章第12段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 12: explain the idea in your own words and connect it with a worked example.
+
+第4章第13段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 13: explain the idea in your own words and connect it with a worked example.
+
+第4章第14段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 14: explain the idea in your own words and connect it with a worked example.
+
+第4章第15段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 15: explain the idea in your own words and connect it with a worked example.
+
+第4章第16段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 16: explain the idea in your own words and connect it with a worked example.
+
+第4章第17段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 17: explain the idea in your own words and connect it with a worked example.
+
+第4章第18段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 18: explain the idea in your own words and connect it with a worked example.
+
+第4章第19段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 19: explain the idea in your own words and connect it with a worked example.
+
+第4章第20段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 20: explain the idea in your own words and connect it with a worked example.
+
+第4章第21段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 21: explain the idea in your own words and connect it with a worked example.
+
+第4章第22段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 22: explain the idea in your own words and connect it with a worked example.
+
+第4章第23段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 23: explain the idea in your own words and connect it with a worked example.
+
+第4章第24段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 24: explain the idea in your own words and connect it with a worked example.
+
+第4章第25段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 25: explain the idea in your own words and connect it with a worked example.
+
+第4章第26段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 26: explain the idea in your own words and connect it with a worked example.
+
+第4章第27段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 27: explain the idea in your own words and connect it with a worked example.
+
+第4章第28段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 28: explain the idea in your own words and connect it with a worked example.
+
+第4章第29段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 29: explain the idea in your own words and connect it with a worked example.
+
+第4章第30段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 30: explain the idea in your own words and connect it with a worked example.
+
+第4章第31段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 31: explain the idea in your own words and connect it with a worked example.
+
+第4章第32段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 32: explain the idea in your own words and connect it with a worked example.
+
+第4章第33段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 33: explain the idea in your own words and connect it with a worked example.
+
+第4章第34段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 34: explain the idea in your own words and connect it with a worked example.
+
+第4章第35段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 35: explain the idea in your own words and connect it with a worked example.
+
+第4章第36段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 36: explain the idea in your own words and connect it with a worked example.
+
+第4章第37段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 37: explain the idea in your own words and connect it with a worked example.
+
+第4章第38段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 38: explain the idea in your own words and connect it with a worked example.
+
+第4章第39段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 39: explain the idea in your own words and connect it with a worked example.
+
+第4章第40段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 40: explain the idea in your own words and connect it with a worked example.
+
+第4章第41段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 41: explain the idea in your own words and connect it with a worked example.
+
+第4章第42段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 42: explain the idea in your own words and connect it with a worked example.
+
+第4章第43段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 43: explain the idea in your own words and connect it with a worked example.
+
+第4章第44段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 44: explain the idea in your own words and connect it with a worked example.
+
+第4章第45段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 45: explain the idea in your own words and connect it with a worked example.
+
+第4章第46段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 46: explain the idea in your own words and connect it with a worked example.
+
+第4章第47段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 47: explain the idea in your own words and connect it with a worked example.
+
+第4章第48段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 48: explain the idea in your own words and connect it with a worked example.
+
+第4章第49段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 49: explain the idea in your own words and connect it with a worked example.
+
+第4章第50段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 50: explain the idea in your own words and connect it with a worked example.
+
+第4章第51段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 51: explain the idea in your own words and connect it with a worked example.
+
+第4章第52段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 52: explain the idea in your own words and connect it with a worked example.
+
+第4章第53段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 53: explain the idea in your own words and connect it with a worked example.
+
+第4章第54段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 54: explain the idea in your own words and connect it with a worked example.
+
+第4章第55段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 55: explain the idea in your own words and connect it with a worked example.
+
+第4章第56段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 56: explain the idea in your own words and connect it with a worked example.
+
+第4章第57段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 57: explain the idea in your own words and connect it with a worked example.
+
+第4章第58段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 58: explain the idea in your own words and connect it with a worked example.
+
+第4章第59段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 59: explain the idea in your own words and connect it with a worked example.
+
+第4章第60段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 60: explain the idea in your own words and connect it with a worked example.
+
+第4章第61段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 61: explain the idea in your own words and connect it with a worked example.
+
+第4章第62段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 62: explain the idea in your own words and connect it with a worked example.
+
+第4章第63段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 63: explain the idea in your own words and connect it with a worked example.
+
+第4章第64段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 64: explain the idea in your own words and connect it with a worked example.
+
+第4章第65段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 65: explain the idea in your own words and connect it with a worked example.
+
+第4章第66段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 66: explain the idea in your own words and connect it with a worked example.
+
+第4章第67段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 67: explain the idea in your own words and connect it with a worked example.
+
+第4章第68段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 68: explain the idea in your own words and connect it with a worked example.
+
+第4章第69段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 69: explain the idea in your own words and connect it with a worked example.
+
+第4章第70段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 70: explain the idea in your own words and connect it with a worked example.
+
+第4章第71段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 71: explain the idea in your own words and connect it with a worked example.
+
+第4章第72段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 72: explain the idea in your own words and connect it with a worked example.
+
+第4章第73段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 73: explain the idea in your own words and connect it with a worked example.
+
+第4章第74段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 74: explain the idea in your own words and connect it with a worked example.
+
+第4章第75段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 75: explain the idea in your own words and connect it with a worked example.
+
+第4章第76段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 76: explain the idea in your own words and connect it with a worked example.
+
+第4章第77段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 77: explain the idea in your own words and connect it with a worked example.
+
+第4章第78段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 78: explain the idea in your own words and connect it with a worked example.
+
+第4章第79段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 79: explain the idea in your own words and connect it with a worked example.
+
+第4章第80段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 80: explain the idea in your own words and connect it with a worked example.
+
+第4章第81段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 81: explain the idea in your own words and connect it with a worked example.
+
+第4章第82段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 82: explain the idea in your own words and connect it with a worked example.
+
+第4章第83段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 83: explain the idea in your own words and connect it with a worked example.
+
+第4章第84段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 84: explain the idea in your own words and connect it with a worked example.
+
+第4章第85段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 85: explain the idea in your own words and connect it with a worked example.
+
+第4章第86段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 86: explain the idea in your own words and connect it with a worked example.
+
+第4章第87段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 87: explain the idea in your own words and connect it with a worked example.
+
+第4章第88段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 88: explain the idea in your own words and connect it with a worked example.
+
+第4章第89段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 89: explain the idea in your own words and connect it with a worked example.
+
+第4章第90段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 90: explain the idea in your own words and connect it with a worked example.
+
+第4章第91段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 91: explain the idea in your own words and connect it with a worked example.
+
+第4章第92段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 92: explain the idea in your own words and connect it with a worked example.
+
+第4章第93段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 93: explain the idea in your own words and connect it with a worked example.
+
+第4章第94段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 94: explain the idea in your own words and connect it with a worked example.
+
+第4章第95段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 95: explain the idea in your own words and connect it with a worked example.
+
+第4章第96段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 96: explain the idea in your own words and connect it with a worked example.
+
+第4章第97段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 97: explain the idea in your own words and connect it with a worked example.
+
+第4章第98段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 98: explain the idea in your own words and connect it with a worked example.
+
+第4章第99段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 99: explain the idea in your own words and connect it with a worked example.
+
+第4章第100段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 100: explain the idea in your own words and connect it with a worked example.
+
+第4章第101段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 101: explain the idea in your own words and connect it with a worked example.
+
+第4章第102段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 102: explain the idea in your own words and connect it with a worked example.
+
+第4章第103段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 103: explain the idea in your own words and connect it with a worked example.
+
+第4章第104段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 104: explain the idea in your own words and connect it with a worked example.
+
+第4章第105段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 105: explain the idea in your own words and connect it with a worked example.
+
+第4章第106段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 106: explain the idea in your own words and connect it with a worked example.
+
+第4章第107段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 107: explain the idea in your own words and connect it with a worked example.
+
+第4章第108段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 108: explain the idea in your own words and connect it with a worked example.
+
+第4章第109段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 109: explain the idea in your own words and connect it with a worked example.
+
+第4章第110段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 110: explain the idea in your own words and connect it with a worked example.
+
+第4章第111段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 111: explain the idea in your own words and connect it with a worked example.
+
+第4章第112段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 112: explain the idea in your own words and connect it with a worked example.
+
+第4章第113段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 113: explain the idea in your own words and connect it with a worked example.
+
+第4章第114段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 114: explain the idea in your own words and connect it with a worked example.
+
+第4章第115段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 115: explain the idea in your own words and connect it with a worked example.
+
+第4章第116段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 116: explain the idea in your own words and connect it with a worked example.
+
+第4章第117段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 117: explain the idea in your own words and connect it with a worked example.
+
+第4章第118段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 118: explain the idea in your own words and connect it with a worked example.
+
+第4章第119段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 119: explain the idea in your own words and connect it with a worked example.
+
+第4章第120段：观察相邻项之差或之比，验证通项公式后，再用数学归纳法说明结论。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 120: explain the idea in your own words and connect it with a worked example.
+
+
+第5章 立体几何
+
+第5章第1段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 1: explain the idea in your own words and connect it with a worked example.
+
+第5章第2段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 2: explain the idea in your own words and connect it with a worked example.
+
+第5章第3段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 3: explain the idea in your own words and connect it with a worked example.
+
+第5章第4段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 4: explain the idea in your own words and connect it with a worked example.
+
+第5章第5段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 5: explain the idea in your own words and connect it with a worked example.
+
+第5章第6段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 6: explain the idea in your own words and connect it with a worked example.
+
+第5章第7段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 7: explain the idea in your own words and connect it with a worked example.
+
+第5章第8段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 8: explain the idea in your own words and connect it with a worked example.
+
+第5章第9段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 9: explain the idea in your own words and connect it with a worked example.
+
+第5章第10段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 10: explain the idea in your own words and connect it with a worked example.
+
+第5章第11段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 11: explain the idea in your own words and connect it with a worked example.
+
+第5章第12段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 12: explain the idea in your own words and connect it with a worked example.
+
+第5章第13段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 13: explain the idea in your own words and connect it with a worked example.
+
+第5章第14段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 14: explain the idea in your own words and connect it with a worked example.
+
+第5章第15段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 15: explain the idea in your own words and connect it with a worked example.
+
+第5章第16段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 16: explain the idea in your own words and connect it with a worked example.
+
+第5章第17段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 17: explain the idea in your own words and connect it with a worked example.
+
+第5章第18段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 18: explain the idea in your own words and connect it with a worked example.
+
+第5章第19段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 19: explain the idea in your own words and connect it with a worked example.
+
+第5章第20段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 20: explain the idea in your own words and connect it with a worked example.
+
+第5章第21段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 21: explain the idea in your own words and connect it with a worked example.
+
+第5章第22段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 22: explain the idea in your own words and connect it with a worked example.
+
+第5章第23段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 23: explain the idea in your own words and connect it with a worked example.
+
+第5章第24段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 24: explain the idea in your own words and connect it with a worked example.
+
+第5章第25段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 25: explain the idea in your own words and connect it with a worked example.
+
+第5章第26段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 26: explain the idea in your own words and connect it with a worked example.
+
+第5章第27段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 27: explain the idea in your own words and connect it with a worked example.
+
+第5章第28段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 28: explain the idea in your own words and connect it with a worked example.
+
+第5章第29段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 29: explain the idea in your own words and connect it with a worked example.
+
+第5章第30段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 30: explain the idea in your own words and connect it with a worked example.
+
+第5章第31段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 31: explain the idea in your own words and connect it with a worked example.
+
+第5章第32段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 32: explain the idea in your own words and connect it with a worked example.
+
+第5章第33段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 33: explain the idea in your own words and connect it with a worked example.
+
+第5章第34段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 34: explain the idea in your own words and connect it with a worked example.
+
+第5章第35段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 35: explain the idea in your own words and connect it with a worked example.
+
+第5章第36段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 36: explain the idea in your own words and connect it with a worked example.
+
+第5章第37段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 37: explain the idea in your own words and connect it with a worked example.
+
+第5章第38段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 38: explain the idea in your own words and connect it with a worked example.
+
+第5章第39段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 39: explain the idea in your own words and connect it with a worked example.
+
+第5章第40段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 40: explain the idea in your own words and connect it with a worked example.
+
+第5章第41段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 41: explain the idea in your own words and connect it with a worked example.
+
+第5章第42段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 42: explain the idea in your own words and connect it with a worked example.
+
+第5章第43段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 43: explain the idea in your own words and connect it with a worked example.
+
+第5章第44段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 44: explain the idea in your own words and connect it with a worked example.
+
+第5章第45段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 45: explain the idea in your own words and connect it with a worked example.
+
+第5章第46段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 46: explain the idea in your own words and connect it with a worked example.
+
+第5章第47段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 47: explain the idea in your own words and connect it with a worked example.
+
+第5章第48段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 48: explain the idea in your own words and connect it with a worked example.
+
+第5章第49段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 49: explain the idea in your own words and connect it with a worked example.
+
+第5章第50段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 50: explain the idea in your own words and connect it with a worked example.
+
+第5章第51段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 51: explain the idea in your own words and connect it with a worked example.
+
+第5章第52段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 52: explain the idea in your own words and connect it with a worked example.
+
+第5章第53段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 53: explain the idea in your own words and connect it with a worked example.
+
+第5章第54段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 54: explain the idea in your own words and connect it with a worked example.
+
+第5章第55段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 55: explain the idea in your own words and connect it with a worked example.
+
+第5章第56段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 56: explain the idea in your own words and connect it with a worked example.
+
+第5章第57段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 57: explain the idea in your own words and connect it with a worked example.
+
+第5章第58段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 58: explain the idea in your own words and connect it with a worked example.
+
+第5章第59段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 59: explain the idea in your own words and connect it with a worked example.
+
+第5章第60段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 60: explain the idea in your own words and connect it with a worked example.
+
+第5章第61段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 61: explain the idea in your own words and connect it with a worked example.
+
+第5章第62段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 62: explain the idea in your own words and connect it with a worked example.
+
+第5章第63段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 63: explain the idea in your own words and connect it with a worked example.
+
+第5章第64段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 64: explain the idea in your own words and connect it with a worked example.
+
+第5章第65段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 65: explain the idea in your own words and connect it with a worked example.
+
+第5章第66段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 66: explain the idea in your own words and connect it with a worked example.
+
+第5章第67段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 67: explain the idea in your own words and connect it with a worked example.
+
+第5章第68段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 68: explain the idea in your own words and connect it with a worked example.
+
+第5章第69段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 69: explain the idea in your own words and connect it with a worked example.
+
+第5章第70段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 70: explain the idea in your own words and connect it with a worked example.
+
+第5章第71段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 71: explain the idea in your own words and connect it with a worked example.
+
+第5章第72段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 72: explain the idea in your own words and connect it with a worked example.
+
+第5章第73段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 73: explain the idea in your own words and connect it with a worked example.
+
+第5章第74段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 74: explain the idea in your own words and connect it with a worked example.
+
+第5章第75段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 75: explain the idea in your own words and connect it with a worked example.
+
+第5章第76段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 76: explain the idea in your own words and connect it with a worked example.
+
+第5章第77段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 77: explain the idea in your own words and connect it with a worked example.
+
+第5章第78段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 78: explain the idea in your own words and connect it with a worked example.
+
+第5章第79段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 79: explain the idea in your own words and connect it with a worked example.
+
+第5章第80段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 80: explain the idea in your own words and connect it with a worked example.
+
+第5章第81段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 81: explain the idea in your own words and connect it with a worked example.
+
+第5章第82段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 82: explain the idea in your own words and connect it with a worked example.
+
+第5章第83段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 83: explain the idea in your own words and connect it with a worked example.
+
+第5章第84段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 84: explain the idea in your own words and connect it with a worked example.
+
+第5章第85段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 85: explain the idea in your own words and connect it with a worked example.
+
+第5章第86段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 86: explain the idea in your own words and connect it with a worked example.
+
+第5章第87段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 87: explain the idea in your own words and connect it with a worked example.
+
+第5章第88段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 88: explain the idea in your own words and connect it with a worked example.
+
+第5章第89段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 89: explain the idea in your own words and connect it with a worked example.
+
+第5章第90段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 90: explain the idea in your own words and connect it with a worked example.
+
+第5章第91段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 91: explain the idea in your own words and connect it with a worked example.
+
+第5章第92段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 92: explain the idea in your own words and connect it with a worked example.
+
+第5章第93段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 93: explain the idea in your own words and connect it with a worked example.
+
+第5章第94段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 94: explain the idea in your own words and connect it with a worked example.
+
+第5章第95段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 95: explain the idea in your own words and connect it with a worked example.
+
+第5章第96段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 96: explain the idea in your own words and connect it with a worked example.
+
+第5章第97段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 97: explain the idea in your own words and connect it with a worked example.
+
+第5章第98段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 98: explain the idea in your own words and connect it with a worked example.
+
+第5章第99段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 99: explain the idea in your own words and connect it with a worked example.
+
+第5章第100段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 100: explain the idea in your own words and connect it with a worked example.
+
+第5章第101段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 101: explain the idea in your own words and connect it with a worked example.
+
+第5章第102段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 102: explain the idea in your own words and connect it with a worked example.
+
+第5章第103段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 103: explain the idea in your own words and connect it with a worked example.
+
+第5章第104段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 104: explain the idea in your own words and connect it with a worked example.
+
+第5章第105段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 105: explain the idea in your own words and connect it with a worked example.
+
+第5章第106段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 106: explain the idea in your own words and connect it with a worked example.
+
+第5章第107段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 107: explain the idea in your own words and connect it with a worked example.
+
+第5章第108段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 108: explain the idea in your own words and connect it with a worked example.
+
+第5章第109段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 109: explain the idea in your own words and connect it with a worked example.
+
+第5章第110段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 110: explain the idea in your own words and connect it with a worked example.
+
+第5章第111段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 111: explain the idea in your own words and connect it with a worked example.
+
+第5章第112段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 112: explain the idea in your own words and connect it with a worked example.
+
+第5章第113段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 113: explain the idea in your own words and connect it with a worked example.
+
+第5章第114段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 114: explain the idea in your own words and connect it with a worked example.
+
+第5章第115段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 115: explain the idea in your own words and connect it with a worked example.
+
+第5章第116段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 116: explain the idea in your own words and connect it with a worked example.
+
+第5章第117段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 117: explain the idea in your own words and connect it with a worked example.
+
+第5章第118段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 118: explain the idea in your own words and connect it with a worked example.
+
+第5章第119段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 119: explain the idea in your own words and connect it with a worked example.
+
+第5章第120段：先找线面位置关系，再把空间角转化为平面角，最后回到原图核对。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 120: explain the idea in your own words and connect it with a worked example.
+
+
+第6章 解析几何
+
+第6章第1段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 1: explain the idea in your own words and connect it with a worked example.
+
+第6章第2段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 2: explain the idea in your own words and connect it with a worked example.
+
+第6章第3段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 3: explain the idea in your own words and connect it with a worked example.
+
+第6章第4段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 4: explain the idea in your own words and connect it with a worked example.
+
+第6章第5段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 5: explain the idea in your own words and connect it with a worked example.
+
+第6章第6段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 6: explain the idea in your own words and connect it with a worked example.
+
+第6章第7段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 7: explain the idea in your own words and connect it with a worked example.
+
+第6章第8段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 8: explain the idea in your own words and connect it with a worked example.
+
+第6章第9段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 9: explain the idea in your own words and connect it with a worked example.
+
+第6章第10段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 10: explain the idea in your own words and connect it with a worked example.
+
+第6章第11段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 11: explain the idea in your own words and connect it with a worked example.
+
+第6章第12段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 12: explain the idea in your own words and connect it with a worked example.
+
+第6章第13段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 13: explain the idea in your own words and connect it with a worked example.
+
+第6章第14段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 14: explain the idea in your own words and connect it with a worked example.
+
+第6章第15段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 15: explain the idea in your own words and connect it with a worked example.
+
+第6章第16段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 16: explain the idea in your own words and connect it with a worked example.
+
+第6章第17段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 17: explain the idea in your own words and connect it with a worked example.
+
+第6章第18段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 18: explain the idea in your own words and connect it with a worked example.
+
+第6章第19段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 19: explain the idea in your own words and connect it with a worked example.
+
+第6章第20段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 20: explain the idea in your own words and connect it with a worked example.
+
+第6章第21段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 21: explain the idea in your own words and connect it with a worked example.
+
+第6章第22段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 22: explain the idea in your own words and connect it with a worked example.
+
+第6章第23段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 23: explain the idea in your own words and connect it with a worked example.
+
+第6章第24段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 24: explain the idea in your own words and connect it with a worked example.
+
+第6章第25段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 25: explain the idea in your own words and connect it with a worked example.
+
+第6章第26段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 26: explain the idea in your own words and connect it with a worked example.
+
+第6章第27段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 27: explain the idea in your own words and connect it with a worked example.
+
+第6章第28段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 28: explain the idea in your own words and connect it with a worked example.
+
+第6章第29段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 29: explain the idea in your own words and connect it with a worked example.
+
+第6章第30段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 30: explain the idea in your own words and connect it with a worked example.
+
+第6章第31段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 31: explain the idea in your own words and connect it with a worked example.
+
+第6章第32段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 32: explain the idea in your own words and connect it with a worked example.
+
+第6章第33段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 33: explain the idea in your own words and connect it with a worked example.
+
+第6章第34段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 34: explain the idea in your own words and connect it with a worked example.
+
+第6章第35段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 35: explain the idea in your own words and connect it with a worked example.
+
+第6章第36段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 36: explain the idea in your own words and connect it with a worked example.
+
+第6章第37段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 37: explain the idea in your own words and connect it with a worked example.
+
+第6章第38段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 38: explain the idea in your own words and connect it with a worked example.
+
+第6章第39段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 39: explain the idea in your own words and connect it with a worked example.
+
+第6章第40段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 40: explain the idea in your own words and connect it with a worked example.
+
+第6章第41段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 41: explain the idea in your own words and connect it with a worked example.
+
+第6章第42段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 42: explain the idea in your own words and connect it with a worked example.
+
+第6章第43段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 43: explain the idea in your own words and connect it with a worked example.
+
+第6章第44段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 44: explain the idea in your own words and connect it with a worked example.
+
+第6章第45段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 45: explain the idea in your own words and connect it with a worked example.
+
+第6章第46段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 46: explain the idea in your own words and connect it with a worked example.
+
+第6章第47段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 47: explain the idea in your own words and connect it with a worked example.
+
+第6章第48段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 48: explain the idea in your own words and connect it with a worked example.
+
+第6章第49段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 49: explain the idea in your own words and connect it with a worked example.
+
+第6章第50段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 50: explain the idea in your own words and connect it with a worked example.
+
+第6章第51段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 51: explain the idea in your own words and connect it with a worked example.
+
+第6章第52段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 52: explain the idea in your own words and connect it with a worked example.
+
+第6章第53段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 53: explain the idea in your own words and connect it with a worked example.
+
+第6章第54段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 54: explain the idea in your own words and connect it with a worked example.
+
+第6章第55段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 55: explain the idea in your own words and connect it with a worked example.
+
+第6章第56段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 56: explain the idea in your own words and connect it with a worked example.
+
+第6章第57段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 57: explain the idea in your own words and connect it with a worked example.
+
+第6章第58段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 58: explain the idea in your own words and connect it with a worked example.
+
+第6章第59段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 59: explain the idea in your own words and connect it with a worked example.
+
+第6章第60段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 60: explain the idea in your own words and connect it with a worked example.
+
+第6章第61段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 61: explain the idea in your own words and connect it with a worked example.
+
+第6章第62段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 62: explain the idea in your own words and connect it with a worked example.
+
+第6章第63段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 63: explain the idea in your own words and connect it with a worked example.
+
+第6章第64段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 64: explain the idea in your own words and connect it with a worked example.
+
+第6章第65段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 65: explain the idea in your own words and connect it with a worked example.
+
+第6章第66段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 66: explain the idea in your own words and connect it with a worked example.
+
+第6章第67段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 67: explain the idea in your own words and connect it with a worked example.
+
+第6章第68段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 68: explain the idea in your own words and connect it with a worked example.
+
+第6章第69段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 69: explain the idea in your own words and connect it with a worked example.
+
+第6章第70段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 70: explain the idea in your own words and connect it with a worked example.
+
+第6章第71段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 71: explain the idea in your own words and connect it with a worked example.
+
+第6章第72段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 72: explain the idea in your own words and connect it with a worked example.
+
+第6章第73段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 73: explain the idea in your own words and connect it with a worked example.
+
+第6章第74段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 74: explain the idea in your own words and connect it with a worked example.
+
+第6章第75段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 75: explain the idea in your own words and connect it with a worked example.
+
+第6章第76段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 76: explain the idea in your own words and connect it with a worked example.
+
+第6章第77段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 77: explain the idea in your own words and connect it with a worked example.
+
+第6章第78段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 78: explain the idea in your own words and connect it with a worked example.
+
+第6章第79段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 79: explain the idea in your own words and connect it with a worked example.
+
+第6章第80段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 80: explain the idea in your own words and connect it with a worked example.
+
+第6章第81段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 81: explain the idea in your own words and connect it with a worked example.
+
+第6章第82段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 82: explain the idea in your own words and connect it with a worked example.
+
+第6章第83段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 83: explain the idea in your own words and connect it with a worked example.
+
+第6章第84段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 84: explain the idea in your own words and connect it with a worked example.
+
+第6章第85段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 85: explain the idea in your own words and connect it with a worked example.
+
+第6章第86段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 86: explain the idea in your own words and connect it with a worked example.
+
+第6章第87段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 87: explain the idea in your own words and connect it with a worked example.
+
+第6章第88段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 88: explain the idea in your own words and connect it with a worked example.
+
+第6章第89段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 89: explain the idea in your own words and connect it with a worked example.
+
+第6章第90段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 90: explain the idea in your own words and connect it with a worked example.
+
+第6章第91段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 91: explain the idea in your own words and connect it with a worked example.
+
+第6章第92段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 92: explain the idea in your own words and connect it with a worked example.
+
+第6章第93段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 93: explain the idea in your own words and connect it with a worked example.
+
+第6章第94段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 94: explain the idea in your own words and connect it with a worked example.
+
+第6章第95段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 95: explain the idea in your own words and connect it with a worked example.
+
+第6章第96段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 96: explain the idea in your own words and connect it with a worked example.
+
+第6章第97段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 97: explain the idea in your own words and connect it with a worked example.
+
+第6章第98段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 98: explain the idea in your own words and connect it with a worked example.
+
+第6章第99段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 99: explain the idea in your own words and connect it with a worked example.
+
+第6章第100段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 100: explain the idea in your own words and connect it with a worked example.
+
+第6章第101段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 101: explain the idea in your own words and connect it with a worked example.
+
+第6章第102段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 102: explain the idea in your own words and connect it with a worked example.
+
+第6章第103段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 103: explain the idea in your own words and connect it with a worked example.
+
+第6章第104段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 104: explain the idea in your own words and connect it with a worked example.
+
+第6章第105段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 105: explain the idea in your own words and connect it with a worked example.
+
+第6章第106段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 106: explain the idea in your own words and connect it with a worked example.
+
+第6章第107段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 107: explain the idea in your own words and connect it with a worked example.
+
+第6章第108段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 108: explain the idea in your own words and connect it with a worked example.
+
+第6章第109段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 109: explain the idea in your own words and connect it with a worked example.
+
+第6章第110段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 110: explain the idea in your own words and connect it with a worked example.
+
+第6章第111段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 111: explain the idea in your own words and connect it with a worked example.
+
+第6章第112段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 112: explain the idea in your own words and connect it with a worked example.
+
+第6章第113段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 113: explain the idea in your own words and connect it with a worked example.
+
+第6章第114段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 114: explain the idea in your own words and connect it with a worked example.
+
+第6章第115段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 115: explain the idea in your own words and connect it with a worked example.
+
+第6章第116段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 116: explain the idea in your own words and connect it with a worked example.
+
+第6章第117段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 117: explain the idea in your own words and connect it with a worked example.
+
+第6章第118段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 118: explain the idea in your own words and connect it with a worked example.
+
+第6章第119段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 119: explain the idea in your own words and connect it with a worked example.
+
+第6章第120段：设点、列式、消元，关注判别式与参数的取值范围，避免增解或漏解。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 120: explain the idea in your own words and connect it with a worked example.
+
+
+第7章 概率统计
+
+第7章第1段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 1: explain the idea in your own words and connect it with a worked example.
+
+第7章第2段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 2: explain the idea in your own words and connect it with a worked example.
+
+第7章第3段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 3: explain the idea in your own words and connect it with a worked example.
+
+第7章第4段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 4: explain the idea in your own words and connect it with a worked example.
+
+第7章第5段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 5: explain the idea in your own words and connect it with a worked example.
+
+第7章第6段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 6: explain the idea in your own words and connect it with a worked example.
+
+第7章第7段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 7: explain the idea in your own words and connect it with a worked example.
+
+第7章第8段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 8: explain the idea in your own words and connect it with a worked example.
+
+第7章第9段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 9: explain the idea in your own words and connect it with a worked example.
+
+第7章第10段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 10: explain the idea in your own words and connect it with a worked example.
+
+第7章第11段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 11: explain the idea in your own words and connect it with a worked example.
+
+第7章第12段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 12: explain the idea in your own words and connect it with a worked example.
+
+第7章第13段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 13: explain the idea in your own words and connect it with a worked example.
+
+第7章第14段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 14: explain the idea in your own words and connect it with a worked example.
+
+第7章第15段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 15: explain the idea in your own words and connect it with a worked example.
+
+第7章第16段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 16: explain the idea in your own words and connect it with a worked example.
+
+第7章第17段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 17: explain the idea in your own words and connect it with a worked example.
+
+第7章第18段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 18: explain the idea in your own words and connect it with a worked example.
+
+第7章第19段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 19: explain the idea in your own words and connect it with a worked example.
+
+第7章第20段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 20: explain the idea in your own words and connect it with a worked example.
+
+第7章第21段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 21: explain the idea in your own words and connect it with a worked example.
+
+第7章第22段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 22: explain the idea in your own words and connect it with a worked example.
+
+第7章第23段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 23: explain the idea in your own words and connect it with a worked example.
+
+第7章第24段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 24: explain the idea in your own words and connect it with a worked example.
+
+第7章第25段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 25: explain the idea in your own words and connect it with a worked example.
+
+第7章第26段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 26: explain the idea in your own words and connect it with a worked example.
+
+第7章第27段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 27: explain the idea in your own words and connect it with a worked example.
+
+第7章第28段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 28: explain the idea in your own words and connect it with a worked example.
+
+第7章第29段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 29: explain the idea in your own words and connect it with a worked example.
+
+第7章第30段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 30: explain the idea in your own words and connect it with a worked example.
+
+第7章第31段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 31: explain the idea in your own words and connect it with a worked example.
+
+第7章第32段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 32: explain the idea in your own words and connect it with a worked example.
+
+第7章第33段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 33: explain the idea in your own words and connect it with a worked example.
+
+第7章第34段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 34: explain the idea in your own words and connect it with a worked example.
+
+第7章第35段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 35: explain the idea in your own words and connect it with a worked example.
+
+第7章第36段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 36: explain the idea in your own words and connect it with a worked example.
+
+第7章第37段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 37: explain the idea in your own words and connect it with a worked example.
+
+第7章第38段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 38: explain the idea in your own words and connect it with a worked example.
+
+第7章第39段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 39: explain the idea in your own words and connect it with a worked example.
+
+第7章第40段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 40: explain the idea in your own words and connect it with a worked example.
+
+第7章第41段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 41: explain the idea in your own words and connect it with a worked example.
+
+第7章第42段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 42: explain the idea in your own words and connect it with a worked example.
+
+第7章第43段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 43: explain the idea in your own words and connect it with a worked example.
+
+第7章第44段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 44: explain the idea in your own words and connect it with a worked example.
+
+第7章第45段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 45: explain the idea in your own words and connect it with a worked example.
+
+第7章第46段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 46: explain the idea in your own words and connect it with a worked example.
+
+第7章第47段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 47: explain the idea in your own words and connect it with a worked example.
+
+第7章第48段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 48: explain the idea in your own words and connect it with a worked example.
+
+第7章第49段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 49: explain the idea in your own words and connect it with a worked example.
+
+第7章第50段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 50: explain the idea in your own words and connect it with a worked example.
+
+第7章第51段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 51: explain the idea in your own words and connect it with a worked example.
+
+第7章第52段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 52: explain the idea in your own words and connect it with a worked example.
+
+第7章第53段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 53: explain the idea in your own words and connect it with a worked example.
+
+第7章第54段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 54: explain the idea in your own words and connect it with a worked example.
+
+第7章第55段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 55: explain the idea in your own words and connect it with a worked example.
+
+第7章第56段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 56: explain the idea in your own words and connect it with a worked example.
+
+第7章第57段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 57: explain the idea in your own words and connect it with a worked example.
+
+第7章第58段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 58: explain the idea in your own words and connect it with a worked example.
+
+第7章第59段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 59: explain the idea in your own words and connect it with a worked example.
+
+第7章第60段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 60: explain the idea in your own words and connect it with a worked example.
+
+第7章第61段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 61: explain the idea in your own words and connect it with a worked example.
+
+第7章第62段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 62: explain the idea in your own words and connect it with a worked example.
+
+第7章第63段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 63: explain the idea in your own words and connect it with a worked example.
+
+第7章第64段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 64: explain the idea in your own words and connect it with a worked example.
+
+第7章第65段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 65: explain the idea in your own words and connect it with a worked example.
+
+第7章第66段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 66: explain the idea in your own words and connect it with a worked example.
+
+第7章第67段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 67: explain the idea in your own words and connect it with a worked example.
+
+第7章第68段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 68: explain the idea in your own words and connect it with a worked example.
+
+第7章第69段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 69: explain the idea in your own words and connect it with a worked example.
+
+第7章第70段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 70: explain the idea in your own words and connect it with a worked example.
+
+第7章第71段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 71: explain the idea in your own words and connect it with a worked example.
+
+第7章第72段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 72: explain the idea in your own words and connect it with a worked example.
+
+第7章第73段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 73: explain the idea in your own words and connect it with a worked example.
+
+第7章第74段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 74: explain the idea in your own words and connect it with a worked example.
+
+第7章第75段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 75: explain the idea in your own words and connect it with a worked example.
+
+第7章第76段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 76: explain the idea in your own words and connect it with a worked example.
+
+第7章第77段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 77: explain the idea in your own words and connect it with a worked example.
+
+第7章第78段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 78: explain the idea in your own words and connect it with a worked example.
+
+第7章第79段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 79: explain the idea in your own words and connect it with a worked example.
+
+第7章第80段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 80: explain the idea in your own words and connect it with a worked example.
+
+第7章第81段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 81: explain the idea in your own words and connect it with a worked example.
+
+第7章第82段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 82: explain the idea in your own words and connect it with a worked example.
+
+第7章第83段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 83: explain the idea in your own words and connect it with a worked example.
+
+第7章第84段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 84: explain the idea in your own words and connect it with a worked example.
+
+第7章第85段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 85: explain the idea in your own words and connect it with a worked example.
+
+第7章第86段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 86: explain the idea in your own words and connect it with a worked example.
+
+第7章第87段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 87: explain the idea in your own words and connect it with a worked example.
+
+第7章第88段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 88: explain the idea in your own words and connect it with a worked example.
+
+第7章第89段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 89: explain the idea in your own words and connect it with a worked example.
+
+第7章第90段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 90: explain the idea in your own words and connect it with a worked example.
+
+第7章第91段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 91: explain the idea in your own words and connect it with a worked example.
+
+第7章第92段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 92: explain the idea in your own words and connect it with a worked example.
+
+第7章第93段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 93: explain the idea in your own words and connect it with a worked example.
+
+第7章第94段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 94: explain the idea in your own words and connect it with a worked example.
+
+第7章第95段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 95: explain the idea in your own words and connect it with a worked example.
+
+第7章第96段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 96: explain the idea in your own words and connect it with a worked example.
+
+第7章第97段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 97: explain the idea in your own words and connect it with a worked example.
+
+第7章第98段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 98: explain the idea in your own words and connect it with a worked example.
+
+第7章第99段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 99: explain the idea in your own words and connect it with a worked example.
+
+第7章第100段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 100: explain the idea in your own words and connect it with a worked example.
+
+第7章第101段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 101: explain the idea in your own words and connect it with a worked example.
+
+第7章第102段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 102: explain the idea in your own words and connect it with a worked example.
+
+第7章第103段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 103: explain the idea in your own words and connect it with a worked example.
+
+第7章第104段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 104: explain the idea in your own words and connect it with a worked example.
+
+第7章第105段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 105: explain the idea in your own words and connect it with a worked example.
+
+第7章第106段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 106: explain the idea in your own words and connect it with a worked example.
+
+第7章第107段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 107: explain the idea in your own words and connect it with a worked example.
+
+第7章第108段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 108: explain the idea in your own words and connect it with a worked example.
+
+第7章第109段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 109: explain the idea in your own words and connect it with a worked example.
+
+第7章第110段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 110: explain the idea in your own words and connect it with a worked example.
+
+第7章第111段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 111: explain the idea in your own words and connect it with a worked example.
+
+第7章第112段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 112: explain the idea in your own words and connect it with a worked example.
+
+第7章第113段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 113: explain the idea in your own words and connect it with a worked example.
+
+第7章第114段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 114: explain the idea in your own words and connect it with a worked example.
+
+第7章第115段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 115: explain the idea in your own words and connect it with a worked example.
+
+第7章第116段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 116: explain the idea in your own words and connect it with a worked example.
+
+第7章第117段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 117: explain the idea in your own words and connect it with a worked example.
+
+第7章第118段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 118: explain the idea in your own words and connect it with a worked example.
+
+第7章第119段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 119: explain the idea in your own words and connect it with a worked example.
+
+第7章第120段：明确样本空间，区分互斥事件与独立事件，并结合频率理解概率。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 120: explain the idea in your own words and connect it with a worked example.
+
+
+第8章 英语阅读
+
+第8章第1段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 1: explain the idea in your own words and connect it with a worked example.
+
+第8章第2段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 2: explain the idea in your own words and connect it with a worked example.
+
+第8章第3段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 3: explain the idea in your own words and connect it with a worked example.
+
+第8章第4段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 4: explain the idea in your own words and connect it with a worked example.
+
+第8章第5段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 5: explain the idea in your own words and connect it with a worked example.
+
+第8章第6段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 6: explain the idea in your own words and connect it with a worked example.
+
+第8章第7段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 7: explain the idea in your own words and connect it with a worked example.
+
+第8章第8段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 8: explain the idea in your own words and connect it with a worked example.
+
+第8章第9段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 9: explain the idea in your own words and connect it with a worked example.
+
+第8章第10段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 10: explain the idea in your own words and connect it with a worked example.
+
+第8章第11段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 11: explain the idea in your own words and connect it with a worked example.
+
+第8章第12段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 12: explain the idea in your own words and connect it with a worked example.
+
+第8章第13段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 13: explain the idea in your own words and connect it with a worked example.
+
+第8章第14段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 14: explain the idea in your own words and connect it with a worked example.
+
+第8章第15段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 15: explain the idea in your own words and connect it with a worked example.
+
+第8章第16段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 16: explain the idea in your own words and connect it with a worked example.
+
+第8章第17段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 17: explain the idea in your own words and connect it with a worked example.
+
+第8章第18段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 18: explain the idea in your own words and connect it with a worked example.
+
+第8章第19段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 19: explain the idea in your own words and connect it with a worked example.
+
+第8章第20段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 20: explain the idea in your own words and connect it with a worked example.
+
+第8章第21段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 21: explain the idea in your own words and connect it with a worked example.
+
+第8章第22段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 22: explain the idea in your own words and connect it with a worked example.
+
+第8章第23段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 23: explain the idea in your own words and connect it with a worked example.
+
+第8章第24段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 24: explain the idea in your own words and connect it with a worked example.
+
+第8章第25段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 25: explain the idea in your own words and connect it with a worked example.
+
+第8章第26段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 26: explain the idea in your own words and connect it with a worked example.
+
+第8章第27段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 27: explain the idea in your own words and connect it with a worked example.
+
+第8章第28段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 28: explain the idea in your own words and connect it with a worked example.
+
+第8章第29段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 29: explain the idea in your own words and connect it with a worked example.
+
+第8章第30段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 30: explain the idea in your own words and connect it with a worked example.
+
+第8章第31段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 31: explain the idea in your own words and connect it with a worked example.
+
+第8章第32段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 32: explain the idea in your own words and connect it with a worked example.
+
+第8章第33段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 33: explain the idea in your own words and connect it with a worked example.
+
+第8章第34段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 34: explain the idea in your own words and connect it with a worked example.
+
+第8章第35段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 35: explain the idea in your own words and connect it with a worked example.
+
+第8章第36段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 36: explain the idea in your own words and connect it with a worked example.
+
+第8章第37段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 37: explain the idea in your own words and connect it with a worked example.
+
+第8章第38段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 38: explain the idea in your own words and connect it with a worked example.
+
+第8章第39段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 39: explain the idea in your own words and connect it with a worked example.
+
+第8章第40段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 40: explain the idea in your own words and connect it with a worked example.
+
+第8章第41段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 41: explain the idea in your own words and connect it with a worked example.
+
+第8章第42段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 42: explain the idea in your own words and connect it with a worked example.
+
+第8章第43段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 43: explain the idea in your own words and connect it with a worked example.
+
+第8章第44段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 44: explain the idea in your own words and connect it with a worked example.
+
+第8章第45段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 45: explain the idea in your own words and connect it with a worked example.
+
+第8章第46段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 46: explain the idea in your own words and connect it with a worked example.
+
+第8章第47段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 47: explain the idea in your own words and connect it with a worked example.
+
+第8章第48段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 48: explain the idea in your own words and connect it with a worked example.
+
+第8章第49段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 49: explain the idea in your own words and connect it with a worked example.
+
+第8章第50段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 50: explain the idea in your own words and connect it with a worked example.
+
+第8章第51段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 51: explain the idea in your own words and connect it with a worked example.
+
+第8章第52段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 52: explain the idea in your own words and connect it with a worked example.
+
+第8章第53段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 53: explain the idea in your own words and connect it with a worked example.
+
+第8章第54段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 54: explain the idea in your own words and connect it with a worked example.
+
+第8章第55段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 55: explain the idea in your own words and connect it with a worked example.
+
+第8章第56段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 56: explain the idea in your own words and connect it with a worked example.
+
+第8章第57段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 57: explain the idea in your own words and connect it with a worked example.
+
+第8章第58段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 58: explain the idea in your own words and connect it with a worked example.
+
+第8章第59段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 59: explain the idea in your own words and connect it with a worked example.
+
+第8章第60段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 60: explain the idea in your own words and connect it with a worked example.
+
+第8章第61段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 61: explain the idea in your own words and connect it with a worked example.
+
+第8章第62段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 62: explain the idea in your own words and connect it with a worked example.
+
+第8章第63段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 63: explain the idea in your own words and connect it with a worked example.
+
+第8章第64段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 64: explain the idea in your own words and connect it with a worked example.
+
+第8章第65段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 65: explain the idea in your own words and connect it with a worked example.
+
+第8章第66段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 66: explain the idea in your own words and connect it with a worked example.
+
+第8章第67段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 67: explain the idea in your own words and connect it with a worked example.
+
+第8章第68段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 68: explain the idea in your own words and connect it with a worked example.
+
+第8章第69段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 69: explain the idea in your own words and connect it with a worked example.
+
+第8章第70段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 70: explain the idea in your own words and connect it with a worked example.
+
+第8章第71段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 71: explain the idea in your own words and connect it with a worked example.
+
+第8章第72段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 72: explain the idea in your own words and connect it with a worked example.
+
+第8章第73段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 73: explain the idea in your own words and connect it with a worked example.
+
+第8章第74段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 74: explain the idea in your own words and connect it with a worked example.
+
+第8章第75段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 75: explain the idea in your own words and connect it with a worked example.
+
+第8章第76段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 76: explain the idea in your own words and connect it with a worked example.
+
+第8章第77段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 77: explain the idea in your own words and connect it with a worked example.
+
+第8章第78段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 78: explain the idea in your own words and connect it with a worked example.
+
+第8章第79段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 79: explain the idea in your own words and connect it with a worked example.
+
+第8章第80段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 80: explain the idea in your own words and connect it with a worked example.
+
+第8章第81段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 81: explain the idea in your own words and connect it with a worked example.
+
+第8章第82段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 82: explain the idea in your own words and connect it with a worked example.
+
+第8章第83段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 83: explain the idea in your own words and connect it with a worked example.
+
+第8章第84段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 84: explain the idea in your own words and connect it with a worked example.
+
+第8章第85段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 85: explain the idea in your own words and connect it with a worked example.
+
+第8章第86段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 86: explain the idea in your own words and connect it with a worked example.
+
+第8章第87段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 87: explain the idea in your own words and connect it with a worked example.
+
+第8章第88段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 88: explain the idea in your own words and connect it with a worked example.
+
+第8章第89段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 89: explain the idea in your own words and connect it with a worked example.
+
+第8章第90段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 90: explain the idea in your own words and connect it with a worked example.
+
+第8章第91段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 91: explain the idea in your own words and connect it with a worked example.
+
+第8章第92段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 92: explain the idea in your own words and connect it with a worked example.
+
+第8章第93段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 93: explain the idea in your own words and connect it with a worked example.
+
+第8章第94段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 94: explain the idea in your own words and connect it with a worked example.
+
+第8章第95段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 95: explain the idea in your own words and connect it with a worked example.
+
+第8章第96段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 96: explain the idea in your own words and connect it with a worked example.
+
+第8章第97段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 97: explain the idea in your own words and connect it with a worked example.
+
+第8章第98段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 98: explain the idea in your own words and connect it with a worked example.
+
+第8章第99段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 99: explain the idea in your own words and connect it with a worked example.
+
+第8章第100段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 100: explain the idea in your own words and connect it with a worked example.
+
+第8章第101段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 101: explain the idea in your own words and connect it with a worked example.
+
+第8章第102段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 102: explain the idea in your own words and connect it with a worked example.
+
+第8章第103段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 103: explain the idea in your own words and connect it with a worked example.
+
+第8章第104段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 104: explain the idea in your own words and connect it with a worked example.
+
+第8章第105段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 105: explain the idea in your own words and connect it with a worked example.
+
+第8章第106段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 106: explain the idea in your own words and connect it with a worked example.
+
+第8章第107段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 107: explain the idea in your own words and connect it with a worked example.
+
+第8章第108段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 108: explain the idea in your own words and connect it with a worked example.
+
+第8章第109段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 109: explain the idea in your own words and connect it with a worked example.
+
+第8章第110段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 110: explain the idea in your own words and connect it with a worked example.
+
+第8章第111段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 111: explain the idea in your own words and connect it with a worked example.
+
+第8章第112段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 112: explain the idea in your own words and connect it with a worked example.
+
+第8章第113段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 113: explain the idea in your own words and connect it with a worked example.
+
+第8章第114段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 114: explain the idea in your own words and connect it with a worked example.
+
+第8章第115段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 115: explain the idea in your own words and connect it with a worked example.
+
+第8章第116段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 116: explain the idea in your own words and connect it with a worked example.
+
+第8章第117段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 117: explain the idea in your own words and connect it with a worked example.
+
+第8章第118段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 118: explain the idea in your own words and connect it with a worked example.
+
+第8章第119段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 119: explain the idea in your own words and connect it with a worked example.
+
+第8章第120段：先读题干抓关键词，再回到原文定位同义替换，最后用完整句子作答。复习时把例题的条件、目标与关键步骤写在同一页上，隔一天再独立完成一遍。如果结果与估算不一致，就回到定义检查每一步的依据，并记录容易忽略的边界条件。Reading tip 120: explain the idea in your own words and connect it with a worked example.
+

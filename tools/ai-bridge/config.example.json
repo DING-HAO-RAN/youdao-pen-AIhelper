@@ -1,0 +1,27 @@
+{
+  "listen": "127.0.0.1:8787",
+  "state_dir": "/userdisk/p5lab/ai-bridge",
+  "mode": "auto",
+  "max_tokens": 8192,
+  "timeout_seconds": 300,
+  "disable_prompt": false,
+  "disable_stream": false,
+  "debug_images": false,
+  "providers": [
+    {
+      "id": "my_provider",
+      "name": "我的模型渠道",
+      "type": "openai",
+      "base_url": "https://example.com/v1/chat/completions",
+      "api_key": "在这里填写该渠道的 API Key（勿提交到仓库）",
+      "models": [
+        {
+          "id": "vision-model-name",
+          "name": "模型显示名",
+          "vision": true,
+          "efforts": ["low", "high", "max"]
+        }
+      ]
+    }
+  ]
+}

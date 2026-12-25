@@ -1,0 +1,39 @@
+# Credentials, device state and private data
+config.json
+ui.json
+selected.json
+effort.json
+models.json
+bridge.pid
+data/
+debug-scan/
+last-request.json.debug
+*.log
+backups/
+device-info/
+logs/
+firmware-info/
+source/
+work/
+
+# Build artifacts and binaries
+node_modules/
+.falcon_/
+dist/
+*.amr
+!apps/ai-model-selector/ai-assistant-v2.2.1.amr
+qt-bridge
+qt-bridge-linux-arm64
+qtbridge.exe
+*.exe
+*.pyc
+__pycache__/
+
+# Screenshots and temporary files
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+shots/
+*.tmp

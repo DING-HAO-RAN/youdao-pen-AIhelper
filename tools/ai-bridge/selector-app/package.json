@@ -1,0 +1,27 @@
+{
+  "name": "AI学习助手",
+  "appid": "8005262200000001",
+  "version": "2.2.1",
+  "description": "词典笔本机 AI 答疑：历史记录、多轮追问、作文专项、提示词、Token 用量、界面缩放、多主题、原生风格 Markdown（含化学式）与全屏查看",
+  "icon": "app_icon.png",
+  "quickjs": {
+    "version": "20200705",
+    "bigNum": false
+  },
+  "simulator": {
+    "path": "",
+    "page": ""
+  },
+  "single-js-bundle": false,
+  "scripts": {
+    "build:prod": "aiot-cli -c -q -p"
+  },
+  "keywords": [
+    "iot",
+    "miniapp"
+  ],
+  "devDependencies": {},
+  "dependencies": {
+    "falcon-ui": "^2.0.2"
+  }
+}
